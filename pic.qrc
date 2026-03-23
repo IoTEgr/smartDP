@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>images/fanclose.png</file>
+        <file>images/fanopen.png</file>
+        <file>images/humidity.png</file>
+        <file>images/ledsclose.png</file>
+        <file>images/ledsopen.png</file>
+        <file>images/lightintensity.png</file>
+        <file>images/temperature.png</file>
+        <file>images/waterheater.png</file>
+        <file>images/waterheateropen.png</file>
+        <file>images/VOCs.png</file>
+        <file>images/waterpump.png</file>
+        <file>images/waterpumpopen.png</file>
+    </qresource>
+</RCC>
